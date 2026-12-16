@@ -1,7 +1,7 @@
 defmodule Max72XX.MixProject do
   use Mix.Project
 
-  @version "0.1.0"
+  @version "0.1.1"
 
   def project do
     [
@@ -15,7 +15,7 @@ defmodule Max72XX.MixProject do
       description: description(),
       docs: docs(),
       package: package(),
-      source_url: "https://github.com/luisgabrielroldan/max_72xx",
+      source_url: "https://github.com/lgroldan/max_72xx",
       dialyzer: [
         flags: [
           "-Wunmatched_returns",
@@ -45,9 +45,9 @@ defmodule Max72XX.MixProject do
       maintainers: [
         "Gabriel Roldan"
       ],
-      licenses: ["Apache License 2.0"],
+      licenses: ["Apache-2.0"],
       links: %{
-        "GitHub" => "https://github.com/luisgabrielroldan/max_72xx"
+        "GitHub" => "https://github.com/lgroldan/max_72xx"
       }
     }
   end
@@ -56,7 +56,7 @@ defmodule Max72XX.MixProject do
     [
       main: "readme",
       source_ref: "v#{@version}",
-      source_url: "https://github.com/luisgabrielroldan/max_72xx",
+      source_url: "https://github.com/lgroldan/max_72xx",
       extras: [
         "README.md"
       ]

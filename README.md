@@ -1,6 +1,6 @@
 # Max72XX
 
-[![CircleCI](https://circleci.com/gh/luisgabrielroldan/max_72xx.svg?style=svg)](https://circleci.com/gh/luisgabrielroldan/max_72xx)
+[![CircleCI](https://circleci.com/gh/lgroldan/max_72xx.svg?style=svg)](https://circleci.com/gh/lgroldan/max_72xx)
 [![Hex version](https://img.shields.io/hexpm/v/max_72xx.svg "Hex version")](https://hex.pm/packages/max_72xx)
 [![Hex docs](http://img.shields.io/badge/hex.pm-docs-green.svg "Hex docs")](https://hexdocs.pm/max_72xx)
 
